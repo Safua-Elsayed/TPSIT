@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<h2>Risultato inserimento dati</h2>
+
+<div id="risultato"></div>
+
+<script>
+
+let nome = localStorage.getItem("nome");
+let cognome = localStorage.getItem("cognome");
+let eta = localStorage.getItem("eta");
+let sesso = localStorage.getItem("sesso");
+let indirizzo = localStorage.getItem("indirizzo");
+let citta = localStorage.getItem("citta");
+let provincia = localStorage.getItem("provincia");
+let elenco = localStorage.getItem("sport");
+let commenti = localStorage.getItem("commenti");
+
+let tabella = "<table border='1'>" +
+    "<tr><th>Campo</th><th>Valore</th></tr>" +
+    "<tr><td>Nome</td><td>" + nome + "</td></tr>" +
+    "<tr><td>Cognome</td><td>" + cognome + "</td></tr>" +
+    "<tr><td>Età</td><td>" + eta + "</td></tr>" +
+    "<tr><td>Sesso</td><td>" + sesso + "</td></tr>" +
+    "<tr><td>Indirizzo</td><td>" + indirizzo + "</td></tr>" +
+    "<tr><td>Città</td><td>" + citta + "</td></tr>" +
+    "<tr><td>Provincia</td><td>" + provincia + "</td></tr>" +
+    "<tr><td>Sport</td><td>" + elenco + "</td></tr>" +
+    "<tr><td>Commenti</td><td>" + commenti + "</td></tr>" +
+    "</table>";
+
+document.getElementById("risultato").innerHTML = tabella;
+
+</script>
+
+</body>
+</html>
